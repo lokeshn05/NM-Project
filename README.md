@@ -66,9 +66,9 @@ Visit → [http://localhost:3000](http://localhost:3000)
 
 ---
 ##Author
-**Karthikeyan S**  
-karthikeyansureshbabu06@gmail.com
-(https://github.com/skarthikeyan06)
+**Lokesh N**  
+natarajanlokesh4@gmail.com
+(https://github.com/lokeshn05)
 ---
 ##License
 This project is licensed under the **MIT License** – you are free to use and modify it.
